@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" fill="none">
+  <!-- Background Circle -->
+  <circle cx="100" cy="100" r="80" fill="#f1f5f9"/>
+  
+  <!-- Box -->
+  <g transform="translate(50, 50)">
+    <path d="M50 20L90 40V80L50 100L10 80V40L50 20Z" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="2"/>
+    <path d="M50 60L90 40" stroke="#cbd5e1" stroke-width="2"/>
+    <path d="M50 60L10 40" stroke="#cbd5e1" stroke-width="2"/>
+    <path d="M50 60V100" stroke="#cbd5e1" stroke-width="2"/>
+    
+    <!-- Question mark -->
+    <text x="50" y="55" text-anchor="middle" fill="#94a3b8" font-size="24" font-family="sans-serif" font-weight="bold">?</text>
+  </g>
+</svg>
+
